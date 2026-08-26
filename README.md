@@ -27,6 +27,12 @@
 
 **PPF（HSN Phira+ Frontend）** 是 HSN Phira+ 的官网，面向玩家呈现房间、谱面、社区与 Replay（player presentation / viewer）。一句话数据所有权：**PPF 只做展示层，一切身份、策略与数据来自 PPB API；Phira token 永不进入前端。**
 
+> [!WARNING]
+> 本项目使用了**AI**进行开发
+
+> [!WARNING]
+> 本项目正处于**早期开发阶段**，不建议在生产环境部署
+
 ### 核心特性
 
 - **纯静态 SSG**：Nuxt 3 `ssr:true` + `nitro.preset:'static'`，构建产出 `.output/public` 预渲染 HTML，可直接丢给任意静态托管 / 反代
