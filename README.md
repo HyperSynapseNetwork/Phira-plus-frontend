@@ -52,6 +52,7 @@
 | **部署** | [docs/deployment.md](docs/deployment.md)（SSG 构建 → 反代 / 静态托管） |
 | **开发** | [docs/development.md](docs/development.md)（模块结构 / 页面 / 查看器 / 测试） |
 | **历史计划** | [docs/history/PHASE_A_PLAN.md](docs/history/PHASE_A_PLAN.md)（Phase A 实施计划存档） |
+| **HSN Docs** | [Phira+ 三件套 · 前端文档](https://docs.phira.htadiy.com/services/phira-plus/frontend.html)（概览、部署与参考；由本仓库 `docs/` 与 README 按 Release 同步生成） |
 
 ## 技术栈
 
